@@ -1,0 +1,7 @@
+{
+  "name": "Foodie",
+  "description": "A smart food delivery application that tracks your monthly spending and nutritional intake, powered by AI to analyze your eating habits.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
